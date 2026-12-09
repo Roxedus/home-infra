@@ -1,4 +1,8 @@
 {
+  "workbench.colorCustomizations": {
+    "editorIndentGuide.background1": "#00000001",
+    "editorIndentGuide.activeBackground1": "#ff9900"
+  },
   "yaml.schemas": {
     "Kubernetes configuration": "**/k*/**.yml",
     "https://json.schemastore.org/github-workflow": [
